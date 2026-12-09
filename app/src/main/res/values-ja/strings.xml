@@ -1,0 +1,16 @@
+<resources>
+    <string name="app_name">WingRDPass</string>
+    <string name="mode_label">動作モード</string>
+    <string name="mode_tcp_to_rfcomm">TCP → BT RFCOMM</string>
+    <string name="mode_rfcomm_to_tcp">BT RFCOMM → TCP</string>
+    <string name="device_select">接続先デバイス選択</string>
+    <string name="device_refresh">ペアリング済みデバイスを更新</string>
+    <string name="device_none">ペアリング済みBluetoothデバイスなし</string>
+    <string name="device_no_permission">Bluetooth権限が必要です。</string>
+    <string name="permission_request">権限を許可</string>
+    <string name="start">開始</string>
+    <string name="stop">停止</string>
+    <string name="status_heading">ステータス</string>
+    <string name="status_idle">待機中</string>
+    <string name="select_device_first">接続先デバイスを選択してください。</string>
+</resources>

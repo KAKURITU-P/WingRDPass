@@ -1,0 +1,16 @@
+<resources>
+    <string name="app_name">WingRDPass</string>
+    <string name="mode_label">Mode</string>
+    <string name="mode_tcp_to_rfcomm">TCP → BT RFCOMM</string>
+    <string name="mode_rfcomm_to_tcp">BT RFCOMM → TCP</string>
+    <string name="device_select">Connection target</string>
+    <string name="device_refresh">Refresh paired devices</string>
+    <string name="device_none">No paired Bluetooth devices</string>
+    <string name="device_no_permission">Bluetooth permission is required to list paired devices.</string>
+    <string name="permission_request">Grant permissions</string>
+    <string name="start">Start</string>
+    <string name="stop">Stop</string>
+    <string name="status_heading">Status</string>
+    <string name="status_idle">Standby</string>
+    <string name="select_device_first">Select a Bluetooth device first.</string>
+</resources>
