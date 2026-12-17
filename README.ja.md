@@ -2,7 +2,11 @@
 
 [English](README.md) | [ポータル](https://kakuritu-p.github.io/W2IN-Family/)
 
-WingRDPass は、ローカル TCP と Bluetooth RFCOMM の間で生バイトを全二重中継する動作を確認するための、暫定的な Android アプリです。
+Android 上でローカル TCP と Bluetooth RFCOMM の間で生バイトを中継する暁定ビルドです。TCP 入出力をペアリング済み Bluetooth 機器と橋渡ししたい場合の転送確認に使えます。
+
+- **こんな用途に**: ローカル TCP（`127.0.0.1:3390`）と Bluetooth RFCOMM の間でバイト列を中継/確認したい方。
+- **できること**: 2つの中継モード（TCP→BT RFCOMM / BT RFCOMM→TCP）、フォアグラウンドサービス、固定 SPP UUID、透過的な全二重中継。
+- **状態**: 暁定ビルド（pre-release のみ）。認証付きの汎用転送基盤ではありません。
 
 ## はじめに
 

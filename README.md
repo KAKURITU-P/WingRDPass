@@ -1,8 +1,12 @@
 # WingRDPass
 
-[???](README.ja.md) | [Portal](https://kakuritu-p.github.io/W2IN-Family/)
+[日本語](README.ja.md) | [Portal](https://kakuritu-p.github.io/W2IN-Family/)
 
-WingRDPass is a provisional Android app for testing raw, full-duplex relay between local TCP and Bluetooth RFCOMM.
+Relay raw bytes between a local TCP endpoint and Bluetooth RFCOMM on Android. WingRDPass is a provisional tool for transport checks when you need to bridge TCP input/output to a paired Bluetooth device (or the reverse direction).
+
+- **Good for**: Testing/bridging byte streams between local TCP (`127.0.0.1:3390`) and Bluetooth RFCOMM.
+- **What you get**: Two relay modes (TCP->BT RFCOMM / BT RFCOMM->TCP), foreground service, fixed SPP UUID, and raw full-duplex relay behavior.
+- **Status note**: Provisional build; pre-release only and not a general-purpose authenticated transport.
 
 ## Get started
 
