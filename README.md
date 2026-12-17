@@ -1,13 +1,13 @@
 # WingRDPass
 
-[Portal](https://kakuritu-p.github.io/W2IN-Family/)
+[???](README.ja.md) | [Portal](https://kakuritu-p.github.io/W2IN-Family/)
 
 WingRDPass is a provisional Android app for testing raw, full-duplex relay between local TCP and Bluetooth RFCOMM.
 
 ## Get started
 
-- **Download**: [Latest release](https://github.com/KAKURITU-P/WingRDPass/releases/latest) (pre-release at the time of this README update; check the release page for the current status)
-- **Direct download**: [WingRDPass.apk](https://github.com/KAKURITU-P/WingRDPass/releases/latest/download/WingRDPass.apk)
+- **Download**: [Releases](https://github.com/KAKURITU-P/WingRDPass/releases) (pre-release only at the time of this update; no stable release)
+- **Latest pre-release asset (v0.1.0)**: [WingRDPass-v0.1.0.apk](https://github.com/KAKURITU-P/WingRDPass/releases/download/v0.1.0/WingRDPass-v0.1.0.apk)
 - **Requirements**: Android 9 (API 28) or later; Bluetooth support for RFCOMM relay
 - **License**: Apache License 2.0
 
@@ -48,7 +48,7 @@ The Bluetooth payload protocol is intentionally transparent in this provisional 
 
 ## Security and limitations
 
-- **Provisional status**: this repository currently provides a provisional RFCOMM build for relay checks; behavior and scope may change.
+- **Provisional / pre-release status**: this repository currently provides a provisional RFCOMM build for relay checks; behavior and scope may change.
 - **No Bluetooth HID**: Bluetooth HID and other planned modes are not implemented in this build.
 - **Transparent payload**: payload bytes are relayed as-is; no application-level authentication or payload protocol is added by this provisional relay.
 - **Local TCP exposure**: the TCP side binds to `127.0.0.1:3390`. Do not treat the local endpoint as an authenticated public interface.
