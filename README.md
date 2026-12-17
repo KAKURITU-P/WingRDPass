@@ -7,11 +7,10 @@ WingRDPass is a provisional Android app for testing raw, full-duplex relay betwe
 ## Get started
 
 - **Download**: [Releases](https://github.com/KAKURITU-P/WingRDPass/releases) (pre-release only at the time of this update; no stable release)
-- **Latest pre-release asset (v0.1.0)**: [WingRDPass-v0.1.0.apk](https://github.com/KAKURITU-P/WingRDPass/releases/download/v0.1.0/WingRDPass-v0.1.0.apk)
 - **Requirements**: Android 9 (API 28) or later; Bluetooth support for RFCOMM relay
 - **License**: Apache License 2.0
 
-This build is provisional and is intended for transport checks. Verify the APK on the release page before installing.
+This build is provisional and is intended for transport checks. Select the appropriate APK asset from the Releases page and verify it before installing.
 
 ## Overview
 
@@ -40,7 +39,7 @@ The Bluetooth payload protocol is intentionally transparent in this provisional 
 
 ## Usage
 
-1. Install the APK and grant required Bluetooth permissions.
+1. Download the APK from Releases, install it, and grant required Bluetooth permissions.
 2. Select a relay mode.
 3. For **TCP -> BT RFCOMM**, pair/select the target Bluetooth device first, then start the bridge.
 4. For **BT RFCOMM -> TCP**, start the bridge and connect from the Bluetooth RFCOMM peer.
